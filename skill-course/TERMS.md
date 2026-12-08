@@ -73,7 +73,7 @@ your rights under the GPL.
 
 What you pay for is access to the Skill Nordic service: the tools, the AI credits, updates and support while your
 plan is active. A plan is for one organisation. [*Number of Moodle production sites per plan: to be confirmed by
-Tord.*] Test and staging copies of a site are included.
+Tord.*] Test and staging copies of a site are included. [*to be confirmed by Tord*]
 
 ## 5. Updates and support while the plan is active
 
@@ -133,7 +133,7 @@ The plugin only sends what each tool needs to Skill Nordic. In short:
 - the teacher's e-mail address when a teacher opens Skill Nordic tools from Moodle.
 
 The full list is in the [Skill Course documentation](README.md#data-sent-to-skill-nordic) and in Moodle's plugin privacy
-registry. For personal data sent from your Moodle site, you are the controller and we are the processor.
+registry. For personal data sent from your Moodle site, you are the controller and we are the processor. [*to be confirmed by Tord*]
 [*Data processing agreement: link to be confirmed by Tord.*] Our privacy policy is at
 [skillnordic.no/personvern](https://www.skillnordic.no/personvern).
 

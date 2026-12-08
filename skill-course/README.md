@@ -52,7 +52,8 @@ tool are available.
 4. Teachers add the activity **Skill Course** to a course and choose a tool and its content.
 
 Two settings are off by default: *Send plugin versions* (`mod_skill/sendversions`) and *Switch on the Vimeo player*
-(`mod_skill/enablevimeo`). The plugin does not change them by itself.
+(`mod_skill/enablevimeo`). The plugin does not switch them on by itself. Sites where an earlier version switched the
+Vimeo player on keep it.
 
 ## When the subscription ends
 
