@@ -1,0 +1,40 @@
+name: Skill Theme – report a bug
+description: Something in Skill Theme (theme_skill) does not work as expected.
+title: "Skill Theme: "
+labels: ["skill-theme"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not post passwords, connection keys or personal data about your users. Issues here are public.
+  - type: input
+    id: moodle
+    attributes:
+      label: Moodle version
+      placeholder: For example 4.5.3 or 5.1
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Skill Theme version
+      description: Site administration → Plugins → Plugins overview
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What you did, what you expected, and what happened
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: If it helps.

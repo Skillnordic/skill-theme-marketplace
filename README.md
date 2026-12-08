@@ -22,3 +22,14 @@ Open an issue and describe what you would like the theme to do, and why.
 ## Support
 
 Customers can also contact us at **support@skillnordic.no**. We answer within two working days.
+
+---
+
+## Skill Course
+
+This repository is also the issue tracker for **Skill Course** (`mod_skill`), the Moodle activity module from Skill
+Nordic AS. Read the [Skill Course documentation](skill-course/README.md) for requirements, installation, the data
+that is sent to Skill Nordic and how to report a bug.
+
+[Report a bug in Skill Course](../../issues/new?template=skill-course-bug.yml). Issues about Skill Course get the label
+`skill-course`, and issues about Skill Theme get the label `skill-theme`.
